@@ -229,5 +229,15 @@
    "https://buffer.com/pricing",
    "https://support.buffer.com/en-us/articles/using-buffers-ai-assistant-qbBulfw9sn"
   ]
+ },
+ {
+  "slug": "wix",
+  "name": "Wix AI Website Builder",
+  "official_url": "https://www.wix.com/ai-website-builder",
+  "price_sources": [
+   "https://www.wix.com/plans",
+   "https://www.wix.com/ai-website-builder",
+   "https://www.wix.com/blog/is-wix-free"
+  ]
  }
 ]

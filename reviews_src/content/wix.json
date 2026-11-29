@@ -1,0 +1,35 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Nov 29, 2026",
+ "date_iso": "2026-11-29",
+ "title": "Wix AI Website Builder Review (2026): Free Site, Paid Domain",
+ "meta_description": "Plain-English Wix AI Website Builder review: what the free AI site builder does, what Wix's plans really cost per year, and when to skip it.",
+ "summary": "Wix's AI Website Builder turns a plain-English description of your business into a starter website, then lets you fix it with Aria, Wix's built-in AI agent, or by dragging things around. Building is free. Putting it on your own domain starts at $17 a month, billed yearly.",
+ "one_liner": "Describe your business in plain words and Wix builds you a starter website.",
+ "why_care": "If you still don't have a website, or yours looks like it's from 2009, this gets a real draft up in one sitting instead of a month of back-and-forth with a web guy. You describe what you do, Wix builds the pages, and you change anything you don't like by asking Aria or by hand.\n\nIf you already have a site that brings in work, skip it.",
+ "good_for": [
+  "Get a first website up for a service business with pages, layout, and starter copy from one description.",
+  "Add a booking calendar so customers schedule themselves (Core plan or higher).",
+  "Ask Aria to add a new section, like About Us or a service list, instead of hunting through menus.",
+  "Write search-friendly page titles and descriptions with Wix's AI Meta Tag Creator.",
+  "Start a simple online store with products and payments (Core plan or higher).",
+  "Replace an old site that won't display right on phones."
+ ],
+ "how_to_use": "Step 1: Go to wix.com/ai-website-builder and click start. No credit card needed.\n\nStep 2: When it asks what you want, describe your business in plain words.\n\nStep 3: Use this prompt for a first test:\n\nBuild a website for [your business] in [your town]. We do [your main services] for [who your customers are]. I want a home page, a services page, an about page, and a contact page with my phone number [your number]. Clean, simple, easy to read on a phone.",
+ "what_youll_get": "A starter website with pages, layout, copy, and pictures in a few minutes, per Wix. Expect to rewrite the copy so it sounds like you, swap in your own photos, and check every price, phone number, and service before anyone sees it.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The free plan puts Wix branding on your site and gives you a wixsite.com address, not your own domain.",
+  "Taking payments or bookings starts at Core, $29 a month billed yearly.",
+  "The listed prices are yearly, paid up front. Paying month to month costs more.",
+  "The free domain lasts one year, on first purchase only. After that you pay Wix's renewal price [CHECK: domain renewal price].",
+  "Wix's pages don't say whether AI use has limits on the free plan [CHECK]."
+ ],
+ "verdict": "A fast, free way to get a decent first draft of a website if you don't have one. The AI part is free; the real cost is the yearly plan you need to use your own domain and take payments. That keeps it at \"It's alright.\"",
+ "price_free": "Free: $0. No credit card, Wix hosting, drag-and-drop editor, templates, and the AI website builder, with Wix branding and a wixsite.com address, per Wix's pricing page and Wix's blog.",
+ "price_paid": "Light: $17 a month billed yearly ($204 a year), your own domain, no Wix ads. Core: $29 a month billed yearly ($348 a year), adds payments, basic ecommerce, and bookings. Business: $39. Business Elite: $159. Prices are before tax and vary by location. 14-day money-back guarantee on your first upgrade.",
+ "when_to_use": "* You don't have a website yet and need something real this week.\n* Your current site doesn't work on phones and you're tired of paying someone to fix it.\n* You want customers to book appointments or buy from your site without stitching tools together.\n* You'd rather describe what you want than learn a website editor from scratch.",
+ "when_to_skip": "* Your current website already brings in work. Don't fix what isn't broken.\n* All you need is a Google Business Profile or a Facebook page to get found.\n* You won't pay $204 or more a year to use your own domain.\n* You already pay for another website builder and it does the job.",
+ "missing_text": "Here's how the plans line up, per Wix's pricing page and Wix's Nov 2026 pricing post, checked Nov 29, 2026. US prices, before tax.\n\nPlan\tBilled yearly\tBilled monthly\tWhat you get\nFree\t$0\t$0\tAI builder, Wix branding, wixsite.com address\nLight\t$17/month ($204/year)\t$24/month\tYour own domain, 2 GB storage, 2 collaborators\nCore\t$29/month ($348/year)\t$36/month\tPayments, basic ecommerce, bookings, 50 GB\nBusiness\t$39/month ($468/year)\t$46/month\tStandard ecommerce, 100 GB, 10 collaborators\nBusiness Elite\t$159/month ($1,908/year)\t$172/month\tAdvanced ecommerce, unlimited storage\n\nThe catches:\n\n* The yearly price is charged in full when you buy. The monthly number on the page is not what hits your card.\n* Wix says every plan includes its AI creation tools. You don't buy a better AI by paying more.\n* The free domain voucher is good for one new domain from Wix, for one year, on your first plan purchase only.\n* Light can't take payments. A plumber who wants online booking or deposits needs Core or higher.\n\nBottom line: Build it free. Pay only when it's good enough to put your name on.",
+ "privacy": "Whatever you tell the builder and Aria about your business goes through Wix's AI tools, and your site, contacts, and any store data live on Wix.\n\nWe did not read Wix's privacy policy or terms for this review [CHECK: which AI providers Wix uses and how your prompts are stored]. Read them before you paste in anything private.",
+ "alternatives": "* ChatGPT: Writes your page copy free, then you paste it into any website builder. Read our ChatGPT review.\n* Claude: Strong writer if you want pages that sound less canned. Read our Claude review.\n* Squarespace AI: Another website builder with AI help. It's in our directory; we haven't reviewed it yet."
+}

@@ -555,14 +555,14 @@
   "name": "Wix AI Website Builder",
   "slug": "wix",
   "url": "https://www.wix.com",
-  "what_its_for": "Website builder from Wix that creates sites from text.",
+  "what_its_for": "Wix's AI builds a starter website from a plain-English description. Free to build; your own domain costs extra.",
   "tags": [
    "coding/website"
   ],
   "free_tier": true,
-  "paid_from": "Billed yearly, see wix.com/plans",
+  "paid_from": "$17/mo billed yearly (Light)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-11-29",
   "why": "Get a basic website up without hiring a developer."
  },
  {
