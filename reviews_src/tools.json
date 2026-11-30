@@ -239,5 +239,15 @@
    "https://www.wix.com/ai-website-builder",
    "https://www.wix.com/blog/is-wix-free"
   ]
+ },
+ {
+  "slug": "squarespace-ai",
+  "name": "Squarespace AI",
+  "official_url": "https://www.squarespace.com/blog/ai-tools-overview",
+  "price_sources": [
+   "https://www.squarespace.com/pricing",
+   "https://www.squarespace.com/blog/ai-tools-overview",
+   "https://support.squarespace.com/hc/en-us/articles/46668956855053-Use-AI-credits-for-Squarespace-AI-tools"
+  ]
  }
 ]

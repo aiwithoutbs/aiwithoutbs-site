@@ -569,14 +569,14 @@
   "name": "Squarespace AI",
   "slug": "squarespace-ai",
   "url": "https://www.squarespace.com",
-  "what_its_for": "Website builder from Squarespace with AI design help.",
+  "what_its_for": "Squarespace's Blueprint AI builds a full multi-page website draft from a description. No free plan; 14-day free trial.",
   "tags": [
    "coding/website"
   ],
-  "free_tier": null,
+  "free_tier": false,
   "paid_from": "$19/mo billed yearly (Basic)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-11-30",
   "why": "Build a clean site faster with AI suggestions."
  },
  {
