@@ -49,6 +49,7 @@ def validate(slug,c):
     if ex is not None and not(isinstance(ex,dict) and ex.get("text") and ex.get("kind") in("illustrative","tested")):
         e.append("example_output needs text and kind illustrative|tested")
     if ex and ex.get("kind")=="tested" and not ex.get("tested_on"): e.append("tested example needs tested_on date")
+    if "[CHECK" in json.dumps(c): e.append("internal [CHECK] note left in text; verify the claim or reword it for readers, then remove the note")
     return e
 FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">'
 NAV=[("/reviews","Reviews"),("/directory","Directory"),("/glossary","The What-the-Hell-Did-He-Just-Say? Vocabulary List")]
