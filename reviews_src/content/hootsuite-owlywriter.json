@@ -1,0 +1,35 @@
+{
+ "verdict_tier": "Could be left alone",
+ "last_checked": "Dec 1, 2026",
+ "date_iso": "2026-12-01",
+ "title": "Hootsuite OwlyWriter (Wisdom) Review (2026): Worth $99?",
+ "meta_description": "Plain-English review of Hootsuite's AI writer, OwlyWriter, now called Wisdom: what it does, what Hootsuite costs, and when to skip it.",
+ "summary": "OwlyWriter AI is now called Wisdom. It writes social posts, captions, and hashtags inside Hootsuite, the social media scheduler. It's included on every plan, but there's no free plan: Standard is $99 a month per user, billed yearly.",
+ "one_liner": "Hootsuite's built-in AI that writes your social posts, captions, and hashtags.",
+ "why_care": "If you already pay for Hootsuite to schedule posts across several accounts, Wisdom saves you from staring at a blank caption box. It drafts the post, suggests hashtags, and reworks one post for each network, right where you schedule it.\n\nIf you're a one-person shop posting to Facebook a few times a week, skip it. $1,188 a year is a lot for captions.",
+ "good_for": [
+  "Write a week of Facebook and Instagram captions from one topic, like a holiday sale.",
+  "Turn a blog post or product page link into a social post.",
+  "Rework one post so it fits LinkedIn, Instagram, and Facebook without rewriting it three times.",
+  "Get hashtag suggestions so you're not guessing.",
+  "Get post ideas when you don't know what to say this week.",
+  "Draft replies to comments and customer messages, per Hootsuite."
+ ],
+ "how_to_use": "Step 1: Start the 14-day free trial at hootsuite.com/plans.\n\nStep 2: In your dashboard, go to the inspiration area and pick the type of AI help you need. Hootsuite's own guide says to start there.\n\nStep 3: Use this prompt for a first test:\n\nWrite 3 Facebook posts for [your business] in [your town] about [this month's offer]. Our customers are [who they are]. Keep it plain and friendly, under 60 words each, and end with a call to [your phone number or website].",
+ "what_youll_get": "Hootsuite says you get a list of post ideas, then captions and hashtags, and the one you pick opens in the composer to edit and schedule. Expect to fix the tone so it sounds like you and check every price and date before it goes out.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "No free plan. After the 14-day trial, Standard is $99 a month per user billed yearly ($1,188 a year), or $149 month to month.",
+  "AI use runs on credits: 100 a month on Standard, Professional, and Advanced. Hootsuite's pricing page doesn't say how much one caption costs in credits.",
+  "Trial accounts can only post 10 to 20 times a day, and bulk scheduling is off during the trial.",
+  "Price is per user. Add your office manager and you pay again.",
+  "If all you need is the words, ChatGPT writes captions free, and Buffer's AI Assistant comes free with Buffer."
+ ],
+ "verdict": "Wisdom is fine if Hootsuite already runs your social media. But nobody should pay at least $1,188 a year just to get help writing captions when free tools do the same job. That makes it \"Could be left alone.\"",
+ "price_free": "No free plan. 14-day free trial on Standard, Professional, and Advanced, with daily posting limits of 10 to 20 posts, per Hootsuite's plans page.",
+ "price_paid": "Standard: $99 per user a month billed yearly ($1,188 a year), or $149 month to month. Professional: $199 billed yearly, or $299 monthly. Advanced: $399 billed yearly, or $499 monthly. Enterprise: custom. Each paid plan includes 100 AI credits a month. Prices in USD, before tax.",
+ "when_to_use": "* You already pay for Hootsuite to manage several social accounts.\n* You post to three or more networks and hate rewriting the same post for each one.\n* Someone on your team handles social media and needs a faster first draft.\n* You also use Hootsuite's inbox to answer customer messages.",
+ "when_to_skip": "* You don't use Hootsuite yet. Don't sign up for $1,188 a year just to get the AI writer.\n* You post to one or two accounts a few times a week. Buffer handles that for a lot less.\n* All you need is the words. ChatGPT or Claude writes captions free.\n* You'd need several users. The price goes up with every seat.",
+ "missing_text": "Here's how the plans line up, per Hootsuite's plans page, checked Dec 1, 2026. US prices, per user, before tax.\n\nPlan\tBilled yearly\tBilled monthly\tWhat you get\nStandard\t$99/month ($1,188/year)\t$149/month\t10 social accounts, AI writer, 100 AI credits a month\nProfessional\t$199/month ($2,388/year)\t$299/month\tUnlimited accounts, inbox automation, custom reports\nAdvanced\t$399/month ($4,788/year)\t$499/month\tTeam approvals, message routing\nEnterprise\tCustom\tCustom\tAdvanced listening, SSO, compliance\n\nThe catches:\n\n* The AI writer, caption help, and hashtag suggestions come with every plan. Paying more doesn't get you a better writer, just more Hootsuite.\n* Every paid plan gets 100 AI credits a month. We couldn't confirm from the pricing page how many credits a caption uses or what happens when you run out.\n* The trial caps you at 10 to 20 posts a day and turns off bulk scheduling.\n* Hootsuite says it offers a nonprofit discount on some plans.\n\nBottom line: Use the trial to write a month of posts. If you won't keep paying for Hootsuite's scheduling anyway, don't keep paying for the AI.",
+ "privacy": "Whatever you type about your business goes through Hootsuite's AI, and Hootsuite gets access to every social account you connect.\n\nWe did not read Hootsuite's privacy policy or terms for this review. Read them before you paste in anything private.",
+ "alternatives": "* Buffer AI Assistant: Free AI caption writer built into a cheaper scheduler. Read our Buffer AI Assistant review.\n* ChatGPT: Writes captions free, then you paste them anywhere. Read our ChatGPT review.\n* Canva AI: Makes the post graphics so your captions have something to sit on. Read our Canva AI review."
+}

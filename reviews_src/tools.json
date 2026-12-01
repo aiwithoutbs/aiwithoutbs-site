@@ -249,5 +249,15 @@
    "https://www.squarespace.com/blog/ai-tools-overview",
    "https://support.squarespace.com/hc/en-us/articles/46668956855053-Use-AI-credits-for-Squarespace-AI-tools"
   ]
+ },
+ {
+  "slug": "hootsuite-owlywriter",
+  "name": "Hootsuite OwlyWriter",
+  "official_url": "https://www.hootsuite.com/platform/ai",
+  "price_sources": [
+   "https://www.hootsuite.com/plans",
+   "https://www.hootsuite.com/platform/ai",
+   "https://blog.hootsuite.com/instagram-tools/"
+  ]
  }
 ]
