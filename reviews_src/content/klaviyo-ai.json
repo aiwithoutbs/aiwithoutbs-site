@@ -1,0 +1,36 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 2, 2026",
+ "date_iso": "2026-12-02",
+ "title": "Klaviyo AI Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English review of Klaviyo AI (K:AI): what the Composer marketing agent does, what Klaviyo costs, and who should skip it.",
+ "summary": "Klaviyo AI, which Klaviyo calls K:AI, lives inside Klaviyo's email and text marketing platform. Its Composer agent plans and drafts campaigns from your store data. The free plan includes a small monthly slice of it; Composer's full plan is $20 a month.",
+ "one_liner": "AI built into Klaviyo that plans, writes, and times your store's emails and texts.",
+ "why_care": "If you sell online, especially on Shopify, WooCommerce, or Wix, Klaviyo's AI uses your real customer and order data to tell you who to email, what to say, and when to send it. Composer, its marketing agent, can draft a whole campaign from one plain-English request, for your review.\n\nIf you don't run an online store or you send one newsletter a month, skip it. A simpler email tool or a free chatbot covers you.",
+ "good_for": [
+  "Turn one sentence like \"win back customers who haven't bought in 90 days\" into a drafted campaign with an audience picked out.",
+  "Draft email and text copy that follows your brand voice, per Klaviyo.",
+  "Send each email at the time each customer is most likely to open it (Klaviyo calls this personalized send time).",
+  "Spot customers likely to stop buying, using Klaviyo's churn risk and predicted lifetime value scores.",
+  "Answer \"where's my order?\" questions automatically with Customer Agent (10 resolutions a month on the free plan).",
+  "Get a plain-language read on which campaigns and flows are leaving money on the table."
+ ],
+ "how_to_use": "Step 1: Sign up for Klaviyo's free plan and connect your store (Shopify, WooCommerce, Wix, and others).\n\nStep 2: Open Composer, Klaviyo's AI marketing agent. AI features are marked with a sparkle icon.\n\nStep 3: Paste this as a first test:\n\nI run [your business] in [your town]. Build a campaign for customers who bought from us before but not in the last 90 days. Offer [your offer] until [end date]. Keep the email under 120 words, plain and friendly, and show me the audience and send plan before anything goes out.",
+ "what_youll_get": "Klaviyo says Composer builds the audience, drafts the content, and maps out the send plan, and you approve it before it sends. Expect to rewrite parts so it sounds like you and to check every price, date, and discount code.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The free plan stops at 250 active profiles and 500 emails a month. Go over either and Klaviyo can pause your sending until you upgrade.",
+  "Composer runs on credits. Free gets $10 of usage a month; the $20-a-month Composer plan gets 4 times that. Klaviyo doesn't say how many credits one campaign takes.",
+  "Run out and Klaviyo can bill extra Composer use at $10 per 1,000 credits, unless you set your upgrade preference to None. Unused credits don't roll over.",
+  "Free plan email support only lasts your first 60 days.",
+  "You can't fully opt out: Klaviyo says its predictive AI is core to the platform. The writing tools are optional.",
+  "Not selling online? Mailchimp or a free chatbot like ChatGPT covers basic newsletters."
+ ],
+ "verdict": "If you run an online store, Klaviyo's AI is a real help because it works from your actual order data, and the free plan lets you try it. If you don't sell online, it's more machine than you need. That makes it \"It's alright.\"",
+ "price_free": "Free plan: up to 250 active profiles and 500 emails a month, $5 of text messages, and $10 of Composer AI usage a month, per Klaviyo's pricing page.",
+ "price_paid": "Email plan from $20 a month (500 active profiles, 5,000 emails). Marketing plan from $25 a month (first month $1, limited-time offer). Composer AI plan $20 a month for 4 times the free usage; extra use $10 per 1,000 credits. Prices climb with your contact count. USD.",
+ "when_to_use": "* You sell online and your store connects to Klaviyo.\n* You already send emails or texts to past customers and want them better timed and better aimed.\n* You want win-back, abandoned-cart, and thank-you emails built from your real order history.\n* You get a lot of \"where's my order?\" messages.",
+ "when_to_skip": "* You don't sell products online. Klaviyo is built around store data.\n* You send one newsletter a month. Mailchimp's free plan or ChatGPT is plenty.\n* Your list is way past 250 people and you don't want a bill that grows with every contact.\n* You won't read the AI's draft before it goes out.",
+ "missing_text": "Here's how the plans line up, per Klaviyo's pricing page, checked Dec 2, 2026. US prices at the smallest paid size (500 active profiles). Prices go up as your list grows.\n\nPlan\tPrice\tWhat you get\nFree\t$0\t250 active profiles, 500 emails a month, $10 of Composer AI use, $5 of text messages\nEmail\t$20/month\t500 active profiles, 5,000 emails a month, plus everything in Free\nMarketing\t$25/month ($1 first month, limited time)\tEverything in Email, plus more social, reviews, and Customer Hub capacity\nCustom\tTalk to sales\tOver 150,000 active profiles\n\nThe catches:\n\n* Composer is priced on its own: $20 a month for 4 times the free usage, per Klaviyo's FAQ.\n* Credits reset every month and don't carry over. Klaviyo says credit use depends on how big the job is, and it may change how it counts credits.\n* Extra Composer use bills at $10 per 1,000 credits unless you set your upgrade preference to None. Do that on day one.\n* Past the small free allowances, text messages, Customer Agent, and Helpdesk are add-ons on the paid plans.\n\nBottom line: Start free, connect your store, and let Composer build one win-back campaign. If it brings in sales, then pay.",
+ "privacy": "Klaviyo's AI works from your customer list and order history, so it sees a lot about your customers. Klaviyo says it uses outside AI providers like OpenAI and AWS Bedrock, and that those providers are contractually barred from training on customer prompts.\n\nWe did not read Klaviyo's full privacy policy or terms for this review. Read them before you connect your store.",
+ "alternatives": "* Mailchimp AI: Easier email tool if you mostly send newsletters. Read our Mailchimp AI review.\n* ChatGPT: Writes the email copy free, then you paste it into any email tool. Read our ChatGPT review.\n* Canva AI: Makes the graphics for your emails and promos. Read our Canva AI review."
+}

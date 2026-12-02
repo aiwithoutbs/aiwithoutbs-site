@@ -259,5 +259,14 @@
    "https://www.hootsuite.com/platform/ai",
    "https://blog.hootsuite.com/instagram-tools/"
   ]
+ },
+ {
+  "slug": "klaviyo-ai",
+  "name": "Klaviyo AI",
+  "official_url": "https://www.klaviyo.com/solutions/ai",
+  "price_sources": [
+   "https://www.klaviyo.com/pricing",
+   "https://www.klaviyo.com/solutions/ai"
+  ]
  }
 ]

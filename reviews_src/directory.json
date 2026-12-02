@@ -698,15 +698,15 @@
   "name": "Klaviyo AI",
   "slug": "klaviyo-ai",
   "url": "https://www.klaviyo.com",
-  "what_its_for": "AI features inside Klaviyo for email and SMS.",
+  "what_its_for": "AI inside Klaviyo's email and text platform: the Composer agent plans and drafts campaigns from your store data. Free plan up to 250 active profiles.",
   "tags": [
    "marketing/social",
    "automation"
   ],
   "free_tier": true,
-  "paid_from": "Bundled in Klaviyo plans; no separate price",
+  "paid_from": "$20/mo (Email, 500 active profiles); Composer AI $20/mo",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-02",
   "why": "Send better-timed emails without manual setup."
  },
  {
