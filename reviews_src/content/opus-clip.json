@@ -1,0 +1,36 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 3, 2026",
+ "date_iso": "2026-12-03",
+ "title": "Opus Clip Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English review of OpusClip: how it turns long videos into short clips, what it costs, and who should skip it.",
+ "summary": "OpusClip takes one long video, like a webinar, podcast, or Zoom talk, and its AI cuts it into short vertical clips with captions for Reels, TikTok, and YouTube Shorts. There's a free plan to try it; Starter is $15 a month.",
+ "one_liner": "AI that chops one long video into short, captioned social clips.",
+ "why_care": "If you already record long videos, like webinars, podcasts, client Q&As, or live streams, OpusClip finds the short moments worth posting and cuts them into vertical clips with captions, per OpusClip. One recording can turn into a week of posts without you sitting in an editor.\n\nIf you don't record long videos, skip it. There's nothing for it to cut.",
+ "good_for": [
+  "Turn a 45-minute webinar or Zoom talk into a batch of short clips for Reels, TikTok, and YouTube Shorts.",
+  "Add animated captions automatically, in 20+ languages, per OpusClip.",
+  "Reframe a wide video to vertical and keep the speaker centered as they move.",
+  "Cut out filler words and dead silence (paid plans).",
+  "Get a Virality Score on each clip to help pick which to post first (paid plans; it's OpusClip's guess, not a promise).",
+  "Post or schedule clips straight to YouTube Shorts, TikTok, and Instagram Reels (paid plans)."
+ ],
+ "how_to_use": "Step 1: Sign up for OpusClip's free plan at opus.pro.\n\nStep 2: Upload a video you already have, like a recorded webinar, a podcast, or a talk you gave. Under an hour keeps you inside the free plan's 60 credits (1 credit per minute of video).\n\nStep 3: Use the processing timeframe slider to pick only the part you want cut, so you don't burn credits on the intro and small talk. Then let it make the clips and download the ones you like within 3 days.",
+ "what_youll_get": "OpusClip says you'll get a set of short vertical clips with captions, each with a suggested title and a Virality Score on paid plans. Expect to toss some clips, fix caption spellings of names and business terms, and trim a few starts and endings.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The free plan puts a watermark on your clips, has no editing, and your clips can't be exported after 3 days.",
+  "Credits are minutes: 1 credit per minute of the original video. Free gets 60 a month, Starter 150, Pro 300. A one-hour webinar uses 60.",
+  "Posting to X costs 3 credits per clip, per X account, per OpusClip's help center.",
+  "Monthly credits expire after 60 days. Yearly Pro credits arrive up front and expire after 12 months.",
+  "B-roll, motion graphics, the social scheduler, team seats, and exports to Premiere Pro or DaVinci Resolve are Pro-only.",
+  "Need full editing, not just clips? CapCut's free editor or Descript (we haven't reviewed it) gives you more control."
+ ],
+ "verdict": "If you record long videos and never get around to cutting them, OpusClip saves real editing time, and the free plan lets you try it on one video. If you don't record long videos, it does nothing for you. That makes it \"It's alright.\"",
+ "price_free": "Free forever: 60 credits a month (about 60 minutes of video), clips up to 1080p, AI captions and auto reframe. Watermarked, no editing, and clips expire for export after 3 days, per OpusClip's pricing page.",
+ "price_paid": "Starter $15 a month (150 credits a month, no watermark). Pro $29 a month, or $14.50 a month billed $174 a year (300 credits a month, 2 team seats, scheduler, B-roll). Business is custom pricing. USD.",
+ "when_to_use": "* You already record webinars, podcasts, talks, or long videos.\n* You want to post short videos every week but don't have time to edit.\n* You want captions on your clips without typing them.\n* You want one tool that cuts, captions, and posts the clips.",
+ "when_to_skip": "* You don't record long videos. OpusClip needs footage to cut.\n* You only post a video now and then. Your phone's editor or CapCut is plenty.\n* You want full control over every cut. Use a real editor.\n* You won't watch the clips before they post. The AI picks moments, and it can pick the wrong ones.",
+ "missing_text": "Here's how the plans line up, per OpusClip's pricing page and help center, checked Dec 3, 2026. 1 credit = 1 minute of the video you upload.\n\nPlan\tPrice\tWhat you get\nFree\t$0\t60 credits a month, watermark, no editing, clips exportable for 3 days\nStarter\t$15/month\t150 credits a month, no watermark, editor, 1 brand kit, auto post to YouTube Shorts, TikTok, and Reels\nPro\t$29/month, or $174/year\t300 credits a month, 2 team seats, B-roll, scheduler, Premiere Pro and DaVinci exports\nBusiness\tTalk to sales\tCustom credits, API, priority support\n\nThe catches:\n\n* Every minute you upload costs a credit, even the parts that don't make a clip. Use the timeframe slider to skip the dead parts.\n* Monthly credits expire after 60 days. Cancel and your leftover credits still expire on their original date.\n* Posting to X costs 3 credits per clip, per account.\n* The Virality Score is OpusClip's prediction. It doesn't guarantee views.\n\nBottom line: Upload one webinar on the free plan. If the clips are worth posting, Starter at $15 a month covers about 2.5 hours of video a month.",
+ "privacy": "OpusClip says it is SOC 2 Type 2 compliant, per its pricing page. Your uploaded videos sit on its servers; on the free plan, media storage expires after 3 days.\n\nWe did not read OpusClip's full privacy policy or terms for this review. Read them before you upload client calls or anything private.",
+ "alternatives": "* CapCut: Free editor with auto captions if you'd rather cut clips yourself. Read our CapCut review.\n* Descript: Edit video by editing the transcript (we haven't reviewed it).\n* Loom: For quick how-to videos you record once and share. Read our Loom review."
+}

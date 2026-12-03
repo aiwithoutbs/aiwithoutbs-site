@@ -480,15 +480,15 @@
   "name": "Opus Clip",
   "slug": "opus-clip",
   "url": "https://www.opus.pro",
-  "what_its_for": "Video tool that cuts long videos into short clips.",
+  "what_its_for": "AI that cuts one long video into short captioned clips for Reels, TikTok, and Shorts. Free plan: 60 minutes of video a month, watermarked.",
   "tags": [
    "video",
    "marketing/social"
   ],
   "free_tier": true,
-  "paid_from": "$15/mo (Starter)",
+  "paid_from": "$15/mo (Starter, 150 credits)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-03",
   "why": "Turn one long video into multiple social posts."
  },
  {

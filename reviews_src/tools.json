@@ -268,5 +268,14 @@
    "https://www.klaviyo.com/pricing",
    "https://www.klaviyo.com/solutions/ai"
   ]
+ },
+ {
+  "slug": "opus-clip",
+  "name": "Opus Clip",
+  "official_url": "https://www.opus.pro",
+  "price_sources": [
+   "https://www.opus.pro/pricing",
+   "https://help.opus.pro/docs/article/how-are-credits-consumed"
+  ]
  }
 ]
