@@ -277,5 +277,14 @@
    "https://www.opus.pro/pricing",
    "https://help.opus.pro/docs/article/how-are-credits-consumed"
   ]
+ },
+ {
+  "slug": "copy-ai",
+  "name": "Copy.ai",
+  "official_url": "https://www.copy.ai",
+  "price_sources": [
+   "https://www.copy.ai/prices",
+   "https://www.copy.ai/blog/copy-ai-pricing"
+  ]
  }
 ]

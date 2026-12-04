@@ -525,15 +525,15 @@
   "name": "Copy.ai",
   "slug": "copy-ai",
   "url": "https://www.copy.ai",
-  "what_its_for": "AI writing tool that generates marketing copy.",
+  "what_its_for": "AI writing chat plus sales and marketing workflows, now aimed at bigger teams. Chat plan shows $29/mo.",
   "tags": [
    "writing",
    "marketing/social"
   ],
-  "free_tier": true,
-  "paid_from": "$24/mo billed yearly",
+  "free_tier": false,
+  "paid_from": "$29/mo (Chat, 5 seats)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-04",
   "why": "Write product descriptions and ads without a blank page."
  },
  {

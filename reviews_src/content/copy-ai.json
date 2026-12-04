@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "Could be left alone",
+ "last_checked": "Dec 4, 2026",
+ "date_iso": "2026-12-04",
+ "title": "Copy.ai Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Copy.ai review: what the AI writing and sales workflow platform does, what it costs, and why most small shops can skip it.",
+ "summary": "Copy.ai started as an AI copywriter. Today it sells itself as a \"GTM AI platform\" for sales and marketing teams: chat with several AI models, plus workflows that research leads and draft outreach. The Chat plan shows $29 a month; the workflow plans are built for big teams.",
+ "one_liner": "AI writing chat plus sales-and-marketing workflows, now aimed at bigger teams.",
+ "why_care": "If you write a lot of marketing copy, sales emails, or product descriptions, Copy.ai's Chat plan gives you unlimited chat words and access to OpenAI, Anthropic, and Gemini models in one place, per its pricing page. Its Brand Voice and Infobase features let you save how your business talks and what it sells, so drafts sound more like you.\n\nIf you already pay for ChatGPT, Claude, or Gemini, you have most of this. Skip it.",
+ "good_for": [
+  "Draft product descriptions, ads, and social posts without staring at a blank page.",
+  "Write a first draft of a sales or follow-up email, then fix it in your own words.",
+  "Save your brand voice and company facts once (Brand Voice and Infobase) so drafts stay on message.",
+  "Switch between OpenAI, Anthropic, and Gemini models in one chat window, per Copy.ai.",
+  "Translate marketing copy into other languages (Copy.ai lists translation as a use case; we haven't checked the quality)."
+ ],
+ "how_to_use": "Ready-to-paste prompt:\n\nWrite 3 short product descriptions for [your product or service]. My customers are [who they are]. Keep each under 60 words, plain English, no hype words like \"revolutionary\" or \"game-changing.\" End each one with a simple call to action.\n\nPaste that into Copy.ai Chat (or any AI chat you already use), swap in your details, and keep the best one.",
+ "what_youll_get": "You'll get usable first drafts in seconds. Expect to cut fluff, fix facts about your business, and add your own voice before anything goes out.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The current pricing page shows no free plan. Copy.ai's own April 2026 blog still mentions one; we couldn't confirm it, so look for it when you sign up.",
+  "The pricing page shows the Chat plan at $29 a month next to a \"20% saving\" yearly toggle; we couldn't confirm whether $29 is the monthly or yearly-billed rate.",
+  "The workflow features (lead research, outreach automation) sit on big-team plans: Expansion is $2,000 a month billed $24,000 a year, per the pricing page.",
+  "The site is now pitched at sales and marketing departments at large companies, not one-person shops.",
+  "For everyday writing, ChatGPT or Claude do the same job, and both have free plans. Read our ChatGPT and Claude reviews."
+ ],
+ "verdict": "Copy.ai can write a decent first draft, but it has moved upmarket to big sales teams, and ChatGPT or Claude cover the small-business writing jobs for less. Unless your team already lives in it, that makes it \"Could be left alone.\"",
+ "price_free": "No free plan shown on the current pricing page, checked Dec 4, 2026. Copy.ai's April 2026 blog mentions a free plan; we couldn't confirm it.",
+ "price_paid": "Chat $29 a month as shown (5 seats, unlimited chat words). Workflow plans: Expansion $2,000 a month billed $24,000 a year (150 seats); Scale $3,000 a month billed $36,000 a year (200 seats). A 75-seat plan and Enterprise are also listed; we didn't see their price. USD.",
+ "when_to_use": "* Your team writes a lot of sales and marketing copy every week.\n* You want several AI models in one chat for one price.\n* You want saved brand voice and company facts so every draft stays on message.\n* You run a real sales team and want AI to research leads and draft outreach.",
+ "when_to_skip": "* You already pay for ChatGPT, Claude, or Gemini.\n* You write a few emails and posts a week. A free AI chat is plenty.\n* You're a one-person shop. The workflow plans are priced for departments.\n* You won't read and fix every draft before it goes out.",
+ "missing_text": "Here's how the plans line up, per Copy.ai's pricing page, checked Dec 4, 2026.\n\nPlan\tPrice\tWhat you get\nChat\t$29/month as shown (billing period not confirmed)\t5 seats, unlimited chat words and projects, OpenAI, Anthropic, and Gemini models\n75-seat plan\tPrice not shown to us\t75 seats, 20K workflow credits a month\nExpansion\t$2,000/month, billed $24,000/year\t150 seats, 45K workflow credits a month\nScale\t$3,000/month, billed $36,000/year\t200 seats, 75K workflow credits a month\nEnterprise\tTalk to sales\tAPI access, bulk workflow runs, guided setup\n\nThe catches:\n\n* Workflows run on credits, and Copy.ai says each workflow uses a set number based on how complex and long the task is.\n* We couldn't confirm a free plan on today's pricing page.\n* Most of the site is a pitch for enterprise sales teams. A small shop pays for features it won't use.\n\nBottom line: If you only need writing help, start with a free AI chat you already have. Look at Copy.ai Chat only if you want several models and saved brand voice for a small team.",
+ "privacy": "Copy.ai's pricing page lists enterprise-grade security protocols on its Enterprise plan.\n\nWe did not read Copy.ai's full privacy policy or terms for this review. Read them before you paste in customer lists or private business info.",
+ "alternatives": "* ChatGPT: The all-around AI writer, with a free plan. Read our ChatGPT review.\n* Claude: Strong for longer, careful writing. Read our Claude review.\n* Jasper: Another AI marketing writer (we haven't reviewed it)."
+}
