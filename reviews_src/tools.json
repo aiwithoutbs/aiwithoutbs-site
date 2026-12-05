@@ -286,5 +286,14 @@
    "https://www.copy.ai/prices",
    "https://www.copy.ai/blog/copy-ai-pricing"
   ]
+ },
+ {
+  "slug": "motion",
+  "name": "Motion",
+  "official_url": "https://www.usemotion.com",
+  "price_sources": [
+   "https://www.usemotion.com/pricing",
+   "https://www.usemotion.com/legal/terms-of-service"
+  ]
  }
 ]

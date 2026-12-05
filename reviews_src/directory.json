@@ -406,15 +406,15 @@
   "name": "Motion",
   "slug": "motion",
   "url": "https://www.usemotion.com",
-  "what_its_for": "AI calendar that plans tasks and meetings automatically.",
+  "what_its_for": "AI calendar and task planner that schedules your day and reshuffles it when things change. No free plan; free trial.",
   "tags": [
    "productivity",
    "automation"
   ],
   "free_tier": false,
-  "paid_from": "$19/seat/mo",
+  "paid_from": "$19/seat/mo (Pro AI, as shown)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-05",
   "why": "Stop manually rearranging your day when things change."
  },
  {

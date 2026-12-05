@@ -1,0 +1,35 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 5, 2026",
+ "date_iso": "2026-12-05",
+ "title": "Motion Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Motion review: what the AI calendar and task planner does, what it costs, and who should skip it.",
+ "summary": "Motion is an AI calendar and task planner. You give it your tasks, deadlines, and meetings, and it builds your day for you, then reshuffles it when things change. No free plan, and it bills per seat.",
+ "one_liner": "An AI planner that puts your tasks on your calendar and reshuffles them for you.",
+ "why_care": "If your day falls apart by 10 a.m. and you spend time dragging tasks around your calendar, Motion says it plans your day automatically from your priorities, deadlines, and meetings, and warns you when a task is at risk of missing its deadline. It also does projects, docs, meeting notes, and team planning in one place.\n\nIf you keep a short to-do list and your calendar is mostly empty, skip it.",
+ "good_for": [
+  "Turn a messy to-do list into a scheduled day, with each task given a time slot.",
+  "Re-plan the rest of your week automatically when a client call runs long or a new job comes in.",
+  "Get warned ahead of time when a deadline is at risk, per Motion.",
+  "Forward an email to Motion to turn it into a task, per Motion's site.",
+  "Describe a project in plain words and have Motion draft the task list, then fix it.",
+  "Plan a small team's workload in one place (Business AI plan adds team capacity planning)."
+ ],
+ "how_to_use": "3 setup steps:\n\n1. Start the free trial and connect your Google or Outlook calendar.\n2. Add your 5 most important tasks this week, each with a deadline, a rough duration, and a priority.\n3. Let Motion schedule them, then move one meeting and watch how it rebuilds the plan. If the plan makes sense, keep going. If not, cancel before the trial ends.",
+ "what_youll_get": "You'll get a calendar with your tasks blocked into open time, rebuilt when things move. Expect to tune durations and priorities for a week or two before the plan fits how you really work.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "No free plan. There's a free trial, and per Motion's terms your paid subscription starts automatically when the trial ends, so cancel first if it's not for you.",
+  "It's priced per seat. The pricing page shows Pro AI at $19 and Business AI at $29 per seat a month, with a 33% annual discount; we couldn't confirm whether those are the monthly or yearly-billed rates (one third-party site says yearly).",
+  "AI features run on credits: 7,500 a seat a month on Pro AI and 15,000 on Business AI, per the pricing page. Extra credits are listed at 25 cents per 100 (Pro AI) or 19 cents per 100 (Business AI).",
+  "Time tracking, Gantt charts, dashboards, and team capacity planning are Business AI only.",
+  "Motion's homepage leans on big productivity claims and customer quotes. We couldn't verify them, so judge it on your own trial."
+ ],
+ "verdict": "Motion is useful if your calendar and to-do list are a daily fight, but there's no free plan and it costs per seat, so try it on a real busy week before you pay. That makes it \"It's alright.\"",
+ "price_free": "No free plan. Free trial available; the paid subscription starts automatically when the trial ends, per Motion's terms. Checked Dec 5, 2026.",
+ "price_paid": "Pro AI $19 per seat a month as shown (7,500 AI credits a seat a month). Business AI $29 per seat a month as shown (15,000 credits, plus time tracking, Gantt charts, dashboards, team capacity planning). Annual billing saves 33%; billing period of the shown prices not confirmed. USD.",
+ "when_to_use": "* Your to-do list never fits in your day and you re-plan by hand every morning.\n* You juggle client deadlines and want warning before one slips.\n* You run a small team and want tasks, projects, and calendars in one place.\n* You'll give it a full week of honest setup before judging it.",
+ "when_to_skip": "* Your calendar is light and a paper list works fine.\n* You want something free. Google Calendar plus a simple task list costs nothing.\n* You hate having software move your day around.\n* You'd pay for seats your team won't actually use.",
+ "missing_text": "Here's how the plans line up, per Motion's pricing page, checked Dec 5, 2026.\n\nPlan\tPrice\tWhat you get\nPro AI\t$19/seat/month as shown (billing period not confirmed)\tAI chat, AI calendar and meetings, AI writer, unlimited storage, apps, integrations, 7,500 credits a seat a month\nBusiness AI\t$29/seat/month as shown (billing period not confirmed)\tEverything in Pro AI, plus team capacity planning, dashboards and reports, Gantt charts, time tracking, permissions, priority support, 15,000 credits a seat a month\n\nThe catches:\n\n* No free plan, just a trial that rolls into a paid subscription.\n* AI use runs on monthly credits; extra credits cost money.\n* Annual billing saves 33%, but it locks you in for the year.\n\nBottom line: Try it during a busy week. If it doesn't save you real re-planning time by the end of the trial, cancel.",
+ "privacy": "Motion connects to your calendar and email to plan your day, so it sees your schedule and anything you forward to it.\n\nWe did not read Motion's full privacy policy for this review. Read it before you connect a work calendar or forward client emails.",
+ "alternatives": "* Google Calendar: Free, and fine if you plan your own day. Pair it with Gemini if you live in Google. Read our Gemini review.\n* Notion AI: Tasks and docs in one place if you already use Notion. Read our Notion AI review.\n* Calendly: If your real problem is booking meetings, not planning tasks. Read our Calendly review."
+}
