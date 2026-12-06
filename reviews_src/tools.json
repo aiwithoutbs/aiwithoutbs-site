@@ -295,5 +295,14 @@
    "https://www.usemotion.com/pricing",
    "https://www.usemotion.com/legal/terms-of-service"
   ]
+ },
+ {
+  "slug": "writesonic",
+  "name": "Writesonic",
+  "official_url": "https://writesonic.com",
+  "price_sources": [
+   "https://writesonic.com/pricing",
+   "https://writesonic.com"
+  ]
  }
 ]

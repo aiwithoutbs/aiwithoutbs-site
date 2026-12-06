@@ -540,16 +540,16 @@
   "name": "Writesonic",
   "slug": "writesonic",
   "url": "https://writesonic.com",
-  "what_its_for": "AI writing tool that creates articles and ads.",
+  "what_its_for": "AI search visibility tool: tracks what ChatGPT, Gemini, and Google AI Overviews say about your brand, plus AI articles and site audits. No free plan; 7-day free trial.",
   "tags": [
-   "writing",
-   "marketing/social"
+   "marketing/social",
+   "writing"
   ],
-  "free_tier": null,
+  "free_tier": false,
   "paid_from": "$79/mo billed yearly (Starter)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
-  "why": "Draft blog posts and product copy quickly."
+  "last_checked": "2026-12-06",
+  "why": "See if AI search recommends competitors instead of you."
  },
  {
   "name": "Wix AI Website Builder",

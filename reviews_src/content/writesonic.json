@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "Could be left alone",
+ "last_checked": "Dec 6, 2026",
+ "date_iso": "2026-12-06",
+ "title": "Writesonic Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Writesonic review: it's now an AI search visibility tool, not a cheap writer. What it does, what it costs, and who should skip it.",
+ "summary": "Writesonic used to be known as an AI writer. Today its own site sells it as an AI search visibility platform: it tracks what ChatGPT, Gemini, and Google AI Overviews say about your brand, then helps you fix it with AI articles, site audits, and AI agents. Starter is $79 a month, billed annually.",
+ "one_liner": "Tracks what ChatGPT and Google's AI say about your business, and helps you change it.",
+ "why_care": "More customers now ask ChatGPT or Google's AI who to hire instead of clicking through search results. Writesonic says it shows you which of those AI answers mention your competitors instead of you, ranks what to fix first, and writes articles and page fixes to close the gap.\n\nIf you just want help writing emails, posts, or blog drafts, this isn't that tool anymore. Skip it.",
+ "good_for": [
+  "See whether ChatGPT, Gemini, and Google AI Overviews mention your business when people ask about your kind of work.",
+  "Find out which competitors those AI answers recommend instead of you.",
+  "Get a ranked to-do list of content gaps and technical fixes (the full Action Center is Enterprise only; Growth gets a small trial).",
+  "Draft SEO articles aimed at getting cited by AI search (15 a month on Starter).",
+  "Run site audits to find pages AI tools and Google may have trouble reading (10 audits of up to 100 pages on Starter)."
+ ],
+ "how_to_use": "3 setup steps:\n\n1. Start the 7-day free trial and set up one project for your business.\n2. Track the questions a real customer would ask, like \"best roofer in Charlotte\" or \"affordable bookkeeper for a small business.\"\n3. After a few days, look at which AI answers name you and which name competitors. If that tells you something you can act on, keep it. If not, cancel before the trial ends.",
+ "what_youll_get": "You'll get a dashboard showing how often AI answers mention your brand and your competitors, plus drafted articles and audit fixes to work through. It won't make ChatGPT recommend you overnight, and you still have to publish and fix things yourself or pay someone to.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "It's not a cheap AI writer anymore. The pricing page sells AI search tracking first, with articles as an add-on to that.",
+  "No free plan, just a 7-day free trial. We couldn't confirm whether it needs a card or rolls into a paid plan, so check before you start.",
+  "Starter is $79 a month billed annually (about $948 a year), for 1 user, 1 project, and 50 tracked prompts. We couldn't confirm month-to-month prices.",
+  "The best parts, like the full Action Center, Fact Check, and all 10 AI platforms, are Enterprise only, at custom pricing.",
+  "Want an AI writer? ChatGPT or Claude writes the same kind of drafts for a lot less. Read our ChatGPT review."
+ ],
+ "verdict": "Writesonic is now built for marketing teams and agencies chasing AI search visibility, not for a small shop that needs writing help, and the entry price is $79 a month on a yearly bill. That makes it \"Could be left alone.\"",
+ "price_free": "No free plan. 7-day free trial. Checked Dec 6, 2026.",
+ "price_paid": "Starter $79/mo, Basic $199/mo, Growth $399/mo, all billed annually (annual saves 20%). Enterprise is custom. Monthly-billing prices not confirmed. USD.",
+ "when_to_use": "* You already get leads from Google and want to know if ChatGPT and Google's AI are sending them to competitors.\n* You run marketing for clients or a multi-location business and need proof of where you show up.\n* You have someone who will actually publish the articles and make the fixes.\n* You can commit to a yearly bill.",
+ "when_to_skip": "* You just want help writing emails, ads, or blog posts. Use ChatGPT or Claude.\n* You're a one-person shop with no time to act on a dashboard.\n* You don't want a yearly commitment.\n* Your customers mostly find you by referral or word of mouth.",
+ "missing_text": "Here's how the plans line up, per Writesonic's pricing page, checked Dec 6, 2026.\n\nPlan\tPrice\tWhat you get\nStarter\t$79/month, billed annually\tChatGPT, Gemini, Google AI Overviews tracking; 50 prompts; 15 AI articles a month; 10 site audits; 10 agent trial runs; 1 user, 1 project\nBasic\t$199/month, billed annually\t100 prompts; 25 AI articles a month; 20 site audits; 50 agent trial runs; 2 users\nGrowth\t$399/month, billed annually\t200 prompts; 50 AI articles; 50 site audits; sentiment analysis; Action Center trial; 3 users, 2 projects\nEnterprise\tCustom\tAll 10 AI platforms, full Action Center, full agent access, strategy team\n\nThe catches:\n\n* Prices shown are billed yearly; annual saves 20%.\n* Lower plans only get trial runs of the AI agents.\n* The fix-it features most people want sit on the top plans.\n\nBottom line: Only worth a look if AI search is already costing you real leads and you have someone to do the work.",
+ "privacy": "To track and fix your visibility, Writesonic works with your brand, your website, and, if you connect them, tools like Google Search Console, GA4, and WordPress.\n\nWe did not read Writesonic's full privacy policy for this review. Read it before you connect your site or analytics.",
+ "alternatives": "* ChatGPT: If you really want an AI writer, it drafts posts and articles for a lot less. Read our ChatGPT review.\n* Claude: Strong for longer, careful writing. Read our Claude review.\n* Perplexity: Ask it about your industry yourself for a free, rough look at who AI search recommends. Read our Perplexity review."
+}
