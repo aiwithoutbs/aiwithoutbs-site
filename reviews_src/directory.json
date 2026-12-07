@@ -583,15 +583,15 @@
   "name": "Durable",
   "slug": "durable",
   "url": "https://durable.com",
-  "what_its_for": "AI website builder that creates small-business sites.",
+  "what_its_for": "AI website builder for local service businesses, with booking, a simple CRM, and AI helpers for blogs, reviews, and SEO.",
   "tags": [
    "coding/website"
   ],
   "free_tier": true,
-  "paid_from": "$25/mo (Launch)",
+  "paid_from": "$25/mo, or $22/mo billed yearly (Launch)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
-  "why": "Get a simple business website live in minutes."
+  "last_checked": "2026-12-07",
+  "why": "Get a first website with online booking live fast."
  },
  {
   "name": "Lovable",

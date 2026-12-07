@@ -304,5 +304,14 @@
    "https://writesonic.com/pricing",
    "https://writesonic.com"
   ]
+ },
+ {
+  "slug": "durable",
+  "name": "Durable",
+  "official_url": "https://durable.com",
+  "price_sources": [
+   "https://durable.com/pricing",
+   "https://durable.com"
+  ]
  }
 ]
