@@ -625,15 +625,15 @@
   "name": "Beautiful.ai",
   "slug": "beautiful-ai",
   "url": "https://www.beautiful.ai",
-  "what_its_for": "Presentation tool that designs slides automatically.",
+  "what_its_for": "AI presentation tool that builds slide decks from a prompt or outline and auto-aligns the layout as you edit.",
   "tags": [
    "productivity",
    "images/design"
   ],
-  "free_tier": null,
+  "free_tier": false,
   "paid_from": "$14.50/mo billed yearly (Pro)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-08",
   "why": "Make client decks that look polished without design skills."
  },
  {

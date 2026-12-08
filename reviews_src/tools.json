@@ -313,5 +313,14 @@
    "https://durable.com/pricing",
    "https://durable.com"
   ]
+ },
+ {
+  "slug": "beautiful-ai",
+  "name": "Beautiful.ai",
+  "official_url": "https://www.beautiful.ai",
+  "price_sources": [
+   "https://www.beautiful.ai/pricing",
+   "https://www.beautiful.ai"
+  ]
  }
 ]
