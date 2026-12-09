@@ -669,14 +669,14 @@
   "name": "Read.ai",
   "slug": "read-ai",
   "url": "https://www.read.ai",
-  "what_its_for": "Meeting tool that summarizes calls and tracks engagement.",
+  "what_its_for": "AI meeting notetaker that joins Zoom, Teams, and Meet calls and sends summaries, action items, and transcripts.",
   "tags": [
    "meetings/notes"
   ],
   "free_tier": true,
   "paid_from": "$15/user/mo billed yearly (Pro)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-09",
   "why": "See what was decided and who spoke after the call."
  },
  {

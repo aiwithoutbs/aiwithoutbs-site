@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 9, 2026",
+ "date_iso": "2026-12-09",
+ "title": "Read.ai Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Read.ai review: an AI meeting notetaker for Zoom, Teams, and Meet. What it does, what the free plan covers, what it costs, and what you miss.",
+ "summary": "Read.ai joins your Zoom, Teams, or Google Meet calls, then sends a summary, action items, and a transcript. The free plan covers 5 meeting transcripts a month, no card needed. Pro is $15 a user a month, billed yearly.",
+ "one_liner": "Meeting notes, action items, and a searchable record, without you typing.",
+ "why_care": "If you spend your day on sales calls, client check-ins, or vendor meetings and forget who promised what, Read.ai takes the notes for you. It works across Zoom, Microsoft Teams, and Google Meet, and has phone and desktop apps for in-person meetings.\n\nIf you have two calls a week and a good notepad, skip it.",
+ "good_for": [
+  "Get a recap and action items after a client call without taking notes during it.",
+  "Ask what was decided on last week's call and who owns it, with citations back to the meeting (Ask Read, per its homepage).",
+  "Send action items into tools you already use, like HubSpot, Salesforce, Notion, or Zapier (premium integrations start at Pro).",
+  "Record an in-person meeting on your phone with the mobile app.",
+  "Review calls in 20+ languages, per its pricing page."
+ ],
+ "how_to_use": "3 setup steps:\n\n1. Sign up free with the calendar you use for meetings. No card needed.\n2. Check the settings for which meetings it joins before your next call, so it doesn't show up somewhere it shouldn't.\n3. After your next client call, open the report, read the action items, and fix any names or numbers before you forward it.",
+ "what_youll_get": "You'll get a meeting report: a summary, action items, highlights, and a transcript broken out by speaker. Read.ai says everyone in the meeting can see it's there.\n\nThe AI is only as good as the audio. Check names, prices, and dates before you send a recap to a client.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The free plan stops at 5 meeting transcripts a month. Busy weeks blow through that fast.",
+  "Premium integrations like HubSpot, Salesforce, Notion, and Zapier need Pro: $15 a user a month billed yearly, or $19.75 monthly.",
+  "Audio and video playback and video highlights need Enterprise: $22.50 a user a month billed yearly, or $29.75 monthly.",
+  "HIPAA compliance, SAML and SCIM, and custom data retention sit on Enterprise+ ($29.75 yearly, $39.75 monthly). Health businesses, read the fine print.",
+  "Some clients don't like a bot on the call. Ask first. Already pay for Zoom or Microsoft 365? Their built-in AI recaps may be enough."
+ ],
+ "verdict": "Read.ai is a fair pick if your week is full of client calls and you keep losing track of follow-ups. The free plan is tight, and the useful CRM hookups start at Pro. That makes it \"It's alright.\"",
+ "price_free": "Free plan: 5 meeting transcripts a month, summaries, search, meeting coach, basic integrations, 20+ languages. No credit card required. Checked Dec 9, 2026.",
+ "price_paid": "Pro $15/user/mo billed yearly or $19.75 monthly. Enterprise $22.50/user/mo yearly or $29.75 monthly. Enterprise+ $29.75/user/mo yearly or $39.75 monthly (talk to sales). USD.",
+ "when_to_use": "* You're on client or sales calls most days.\n* You forget who promised what.\n* You want action items to land in your CRM.\n* You meet across Zoom, Teams, and Meet, not just one.",
+ "when_to_skip": "* You have a few calls a week.\n* Your clients don't want a bot on the call.\n* Zoom's or Microsoft's built-in AI recaps already cover you.\n* You need video playback but won't pay Enterprise prices.",
+ "missing_text": "Here's how the plans line up, per Read.ai's pricing page, checked Dec 9, 2026.\n\nPlan\tPrice\tWhat you get\nFree\t$0\t5 meeting transcripts a month, summaries, search, meeting coach, basic integrations\nPro\t$15/user/month billed yearly, or $19.75 monthly\tUnlimited transcripts, 100 file upload credits a month, premium integrations (Notion, Salesforce, HubSpot, Jira, Confluence, Zapier, webhooks)\nEnterprise\t$22.50/user/month billed yearly, or $29.75 monthly\tEverything in Pro plus audio and video playback, video highlights, 200 upload credits, premium support\nEnterprise+\t$29.75/user/month billed yearly, or $39.75 monthly\tHIPAA compliance, SAML and SCIM, custom data retention, EU and Canada hosting, 300 upload credits\n\nThe catches:\n\n* Free stops at 5 transcripts a month.\n* CRM hookups start at Pro.\n* We couldn't read Read.ai's refund terms; the FAQ answers didn't load for us. [Unverified]\n\nBottom line: Worth a look if calls are your workday. Skip it if they're not.",
+ "privacy": "Read.ai holds your meeting recordings, transcripts, and whatever calendar, email, and CRM data you connect. Its homepage lists SOC 2 Type 2, GDPR, and HIPAA compliance, and says it doesn't train on your data by default. Its pricing page puts HIPAA compliance on Enterprise+.\n\nWe did not read Read.ai's full privacy policy for this review. Read it, and tell people on the call they're being recorded.",
+ "alternatives": "* Otter.ai: Another popular meeting notetaker. Read our Otter.ai review.\n* Zoom AI Companion: Already pay for Zoom? Try its built-in recaps first. Read our Zoom AI Companion review.\n* Microsoft Copilot: If your meetings live in Teams. Read our Microsoft Copilot review."
+}

@@ -322,5 +322,14 @@
    "https://www.beautiful.ai/pricing",
    "https://www.beautiful.ai"
   ]
+ },
+ {
+  "slug": "read-ai",
+  "name": "Read.ai",
+  "official_url": "https://www.read.ai",
+  "price_sources": [
+   "https://www.read.ai/plans-pricing",
+   "https://www.read.ai"
+  ]
  }
 ]
