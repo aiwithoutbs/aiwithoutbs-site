@@ -611,14 +611,14 @@
   "name": "Bolt.new",
   "slug": "bolt-new",
   "url": "https://bolt.new",
-  "what_its_for": "AI builder that generates web apps and sites.",
+  "what_its_for": "AI builder that makes websites, apps, and prototypes from a chat, with hosting and databases built in.",
   "tags": [
    "coding/website"
   ],
   "free_tier": true,
   "paid_from": "$25/mo (Pro)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-10",
   "why": "Create a working web tool from a description."
  },
  {

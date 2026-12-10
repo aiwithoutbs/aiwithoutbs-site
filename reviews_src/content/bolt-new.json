@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 10, 2026",
+ "date_iso": "2026-12-10",
+ "title": "Bolt.new Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Bolt.new review: an AI builder that makes websites and simple apps from a chat. What it costs, what the free plan covers, and the catches.",
+ "summary": "Bolt.new builds websites, apps, and prototypes from a plain-English chat, with hosting and databases built in. The free plan has daily token limits and Bolt branding. Pro is $25 a month.",
+ "one_liner": "Describe a website or simple app in a chat, and AI builds it.",
+ "why_care": "If you need a landing page, a quote calculator, or a simple customer portal and can't afford a developer, Bolt writes the code for you while you chat. Hosting, databases, and custom domains are built in, so you don't stitch five accounts together.\n\nIf you just need a basic brochure website, a regular website builder is easier. If that's not you, skip it.",
+ "good_for": [
+  "Build a landing page for a promotion from one description.",
+  "Make a simple internal tool, like a quote calculator or job tracker, without hiring a developer.",
+  "Mock up an app idea to show a partner or investor before you spend real money.",
+  "Start from a Figma design or a GitHub project, per its homepage.",
+  "Host the finished site on your own domain (custom domains start at Pro)."
+ ],
+ "how_to_use": "Copy-paste this into Bolt's chat box:\n\nBuild a one-page website for [your business], a [type of business] in [your town]. Include a headline, three services with short descriptions, customer reviews I can fill in later, and a contact form that collects name, phone, and what they need. Keep it simple and mobile-friendly.",
+ "what_youll_get": "You'll get a working draft site or app you can keep changing by chatting. Every prompt and fix uses tokens, so a long back-and-forth burns through the free plan fast.\n\nAI-written code can break in ways you won't spot. Click every button and test the contact form before you send customers to it.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "The free plan caps you at 300K tokens a day and 1M a month, puts Bolt branding on your site, and has no custom domain.",
+  "Pro is $25 a month and starts at 10M tokens. Big projects and lots of fixes eat tokens. Watch your balance on the Billing & usage page.",
+  "Teams is $30 per paid seat a month, and tokens aren't shared between members.",
+  "Free plan tokens don't roll over. Paid tokens roll over for up to two months while you stay subscribed.",
+  "It's built for product builders. Need a plain business website? Wix, Squarespace, or Durable is less to manage."
+ ],
+ "verdict": "Bolt.new is a real shortcut if you need a custom page or simple app and can't pay a developer. But tokens run out, and you still have to test what the AI builds. That makes it \"It's alright.\"",
+ "price_free": "Free plan: $0, no card required. 300K tokens a day, 1M tokens a month, Bolt branding on websites, website hosting, unlimited databases, up to 3 collaborators. Checked Dec 10, 2026.",
+ "price_paid": "Pro $25/mo (starts at 10M tokens a month, custom domain, no Bolt branding). Teams $30 per paid seat, billed monthly. Enterprise custom pricing. Pricing page says yearly billing saves up to 28%; yearly prices not listed on the page we read. [Unverified] USD.",
+ "when_to_use": "* You need a custom landing page or a simple tool built fast.\n* You can't afford a developer for a first version.\n* You want hosting and a database without extra accounts.\n* You're willing to test what it builds before customers see it.",
+ "when_to_skip": "* You just need a basic brochure website.\n* You don't want to watch a token balance.\n* You need something customers rely on for payments or private data and no one can check the code.\n* A website builder you already pay for covers it.",
+ "missing_text": "Here's how the plans line up, per Bolt's pricing page, checked Dec 10, 2026.\n\nPlan\tPrice\tWhat you get\nFree\t$0\t300K tokens a day, 1M a month, Bolt branding, hosting, up to 3 collaborators\nPro\t$25/month\tNo daily limit, starts at 10M tokens a month, custom domain, no Bolt branding, unused tokens roll over\nTeams\t$30 per paid seat, billed monthly\tEverything in Pro plus centralized billing, team access and admin controls\nEnterprise\tCustom\tSSO, audit logs, compliance support, dedicated account manager\n\nThe catches:\n\n* Tokens measure the work Bolt does, including reading your files and fixing errors.\n* Free tokens don't roll over.\n* Yearly prices weren't shown on the page we read. [Unverified]\n\nBottom line: Good for a fast first version. Not a replacement for testing it yourself.",
+ "privacy": "Bolt holds your project files, code, and whatever data your app's database collects from your customers.\n\nWe did not read Bolt's privacy policy or security pages for this review. Read them before you collect customer data in anything you build.",
+ "alternatives": "* Wix AI Website Builder: Easier if you just need a business website. Read our Wix AI Website Builder review.\n* Durable: A starter website with booking for local service businesses. Read our Durable review.\n* Squarespace AI: A polished site draft from one description. Read our Squarespace AI review."
+}

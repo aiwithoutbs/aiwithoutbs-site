@@ -331,5 +331,14 @@
    "https://www.read.ai/plans-pricing",
    "https://www.read.ai"
   ]
+ },
+ {
+  "slug": "bolt-new",
+  "name": "Bolt.new",
+  "official_url": "https://bolt.new",
+  "price_sources": [
+   "https://bolt.new/pricing",
+   "https://bolt.new"
+  ]
  }
 ]
