@@ -340,5 +340,14 @@
    "https://bolt.new/pricing",
    "https://bolt.new"
   ]
+ },
+ {
+  "slug": "lovable",
+  "name": "Lovable",
+  "official_url": "https://lovable.dev",
+  "price_sources": [
+   "https://lovable.dev/pricing",
+   "https://lovable.dev"
+  ]
  }
 ]

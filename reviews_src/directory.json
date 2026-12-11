@@ -597,14 +597,14 @@
   "name": "Lovable",
   "slug": "lovable",
   "url": "https://lovable.dev",
-  "what_its_for": "AI builder that creates websites and apps from text.",
+  "what_its_for": "AI builder that makes websites and web apps from a chat, with hosting and backend handled.",
   "tags": [
    "coding/website"
   ],
   "free_tier": true,
-  "paid_from": "$25/mo Pro",
+  "paid_from": "$25/mo (Pro)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-11",
   "why": "Build a simple site or tool without coding."
  },
  {
