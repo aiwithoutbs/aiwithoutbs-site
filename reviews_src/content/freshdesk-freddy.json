@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "Could be left alone",
+ "last_checked": "Dec 12, 2026",
+ "date_iso": "2026-12-12",
+ "title": "Freshdesk Freddy AI Review for Small Business (2026): Worth It?",
+ "meta_description": "Plain-English Freshdesk Freddy AI review: the AI agent and reply helper inside Freshdesk support software. What it costs, what's included, and the catches.",
+ "summary": "Freddy AI is the AI built into Freshdesk, a customer support help desk. Every paid plan includes 500 AI Agent sessions once, then you buy more at $49 per 100. Freshdesk starts at $19 per agent a month, billed yearly.",
+ "one_liner": "The AI inside Freshdesk that answers support emails and helps your team reply.",
+ "why_care": "If customer emails pile up and your team answers the same questions all day, Freddy AI Agent can answer some of them for you inside the Freshdesk help desk. Freddy AI Copilot, a paid add-on, helps your people write and send replies faster.\n\nYou have to run your support through Freshdesk to use it. If you answer customer email from a plain inbox and it's working, skip it.",
+ "good_for": [
+  "Answer repeat customer emails, like order status or return policy, with an AI agent that works around the clock.",
+  "Put every support email in one shared inbox so nothing falls through the cracks.",
+  "Give customers a help page and knowledge base where they can find answers themselves.",
+  "Help a team member who struggles with writing get reply suggestions (Copilot add-on, Pro plan and up).",
+  "Sort incoming tickets and translate conversations live. Freshworks' AI page lists both; we didn't confirm which plans include them. [Unverified]"
+ ],
+ "how_to_use": "1. Start the 14-day free trial on Freshdesk's pricing page. You get the Enterprise plan during the trial.\n2. Forward your support email address into Freshdesk and add your top 10 customer questions and answers to the knowledge base.\n3. Turn on the Email AI Agent, send it a few test emails yourself, and read every answer before you let it reply to real customers.",
+ "what_youll_get": "You'll get a help desk with an AI agent that can answer some customer emails from what's in your knowledge base. How many it gets right depends on how good your help articles are. Freshworks advertises \"up to 80% resolution rates.\" That's their marketing number, not ours.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "No free plan is listed on the pricing page, just a 14-day trial. After that, you pick a plan and pay by card or the account is suspended.",
+  "The 500 free AI Agent sessions are once per account, not every month. After that, it's $49 per 100 sessions.",
+  "Freddy AI Copilot, the reply helper for your team, costs $29 per agent a month on top of the plan, and only on Pro ($55) or Enterprise ($89). That's $84 per person a month on Pro.",
+  "Prices shown are billed yearly. You can only downgrade or cancel at the end of your term.",
+  "Only a handful of support emails a week? Tidio or the AI already in your email is cheaper. Read our Tidio review."
+ ],
+ "verdict": "Freddy AI makes sense if you already run your support on Freshdesk. But the free AI sessions run out once, the team reply helper only comes on pricier plans, and per-agent pricing adds up fast for a small shop. That makes it \"Could be left alone.\"",
+ "price_free": "No free plan listed on the pricing page we read. 14-day free trial of the Enterprise plan. Every paid plan includes 500 Freddy AI Agent sessions, once per account. Checked Dec 12, 2026.",
+ "price_paid": "Growth $19/agent/mo, Pro $55/agent/mo, Enterprise $89/agent/mo, all billed yearly. Extra AI Agent sessions $49 per 100. Freddy AI Copilot $29/agent/mo add-on (Pro and Enterprise). Monthly-billing prices not listed on the page we read. [Unverified] USD.",
+ "when_to_use": "* You already run customer support through Freshdesk.\n* You get a steady stream of repeat questions by email.\n* You're willing to write good help articles for the AI to answer from.\n* You'll check the AI's answers before letting it loose on customers.",
+ "when_to_skip": "* You answer a few customer emails a week from a regular inbox.\n* You don't want to pay per agent, plus per AI session.\n* You won't write and update help articles.\n* Your website chat tool already answers common questions.",
+ "missing_text": "Here's how the plans line up, per Freshdesk's pricing page, checked Dec 12, 2026.\n\nPlan\tPrice\tWhat you get\nGrowth\t$19/agent/month, billed yearly\tFreddy AI Agent (first 500 sessions), ticketing and shared inbox, customer portal and knowledge base, reporting\nPro\t$55/agent/month, billed yearly\tEverything in Growth plus multilingual help desk, custom dashboards, intelligent routing, Copilot add-on available\nEnterprise\t$89/agent/month, billed yearly\tEverything in Pro plus Freddy AI Insights, skill-based routing, sandbox, audit logs\n\nThe catches:\n\n* A session is one customer conversation with the AI agent. For email, it's a 72-hour window starting from the customer's first email.\n* Extra sessions expire with your billing cycle. Pay quarterly, and they expire quarterly.\n* Freshdesk doesn't take PayPal, only Visa, Mastercard, Discover, and American Express.\n* Monthly-billing prices weren't shown on the page we read. [Unverified]\n\nBottom line: Fine if you live in Freshdesk. Not worth moving your support there just for the AI.",
+ "privacy": "Freshdesk holds your customer emails, contact details, and ticket history, and its AI reads them to answer and suggest replies.\n\nWe did not read Freshworks' privacy policy or security pages for this review. Read them before you route customer data through it.",
+ "alternatives": "* Tidio: A cheaper website chat with an AI that answers common questions. Read our Tidio review.\n* Intercom Fin: An AI support agent that charges per solved conversation. Read our Intercom Fin review.\n* HubSpot AI (Breeze): Support and CRM in one, if you already use HubSpot. We haven't reviewed it yet."
+}

@@ -349,5 +349,15 @@
    "https://lovable.dev/pricing",
    "https://lovable.dev"
   ]
+ },
+ {
+  "slug": "freshdesk-freddy",
+  "name": "Freshdesk Freddy AI",
+  "official_url": "https://www.freshworks.com/freshdesk/",
+  "price_sources": [
+   "https://www.freshworks.com/freshdesk/pricing/",
+   "https://www.freshworks.com/freshdesk/",
+   "https://www.freshworks.com/ai/"
+  ]
  }
 ]

@@ -713,14 +713,14 @@
   "name": "Freshdesk Freddy AI",
   "slug": "freshdesk-freddy",
   "url": "https://www.freshworks.com/freshdesk/",
-  "what_its_for": "AI assistant inside Freshdesk support software.",
+  "what_its_for": "AI agent and reply helper built into Freshdesk customer support software.",
   "tags": [
    "customer service"
   ],
-  "free_tier": null,
-  "paid_from": "$19/agent/mo billed yearly",
+  "free_tier": false,
+  "paid_from": "$19/agent/mo billed yearly (Growth)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-12",
   "why": "Suggest replies and route tickets faster."
  },
  {
