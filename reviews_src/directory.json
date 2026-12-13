@@ -640,14 +640,14 @@
   "name": "Microsoft Teams Premium (Intelligent Recap)",
   "slug": "teams-premium",
   "url": "https://www.microsoft.com/en-us/microsoft-teams/premium",
-  "what_its_for": "AI meeting summary feature inside Teams.",
+  "what_its_for": "Add-on for Microsoft Teams with AI meeting recaps, notes, and live translation.",
   "tags": [
    "meetings/notes"
   ],
   "free_tier": false,
-  "paid_from": "$10/user/mo billed yearly",
+  "paid_from": "$10/user/mo billed yearly (add-on)",
   "date_added": "2026-11-04",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-13",
   "why": "Get a written recap of Teams meetings automatically."
  },
  {

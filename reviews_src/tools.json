@@ -359,5 +359,15 @@
    "https://www.freshworks.com/freshdesk/",
    "https://www.freshworks.com/ai/"
   ]
+ },
+ {
+  "slug": "teams-premium",
+  "name": "Microsoft Teams Premium (Intelligent Recap)",
+  "official_url": "https://www.microsoft.com/en-us/microsoft-teams/premium",
+  "price_sources": [
+   "https://www.microsoft.com/en-us/microsoft-teams/premium",
+   "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-business-options",
+   "https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/licensing-enhance-teams"
+  ]
  }
 ]

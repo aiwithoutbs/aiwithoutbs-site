@@ -1,0 +1,35 @@
+{
+ "verdict_tier": "Could be left alone",
+ "last_checked": "Dec 13, 2026",
+ "date_iso": "2026-12-13",
+ "title": "Microsoft Teams Premium Review for Small Business (2026)",
+ "meta_description": "Plain-English Microsoft Teams Premium review: AI meeting recaps, notes, and live translation inside Teams. What it costs, what you need first, and the catches.",
+ "summary": "Teams Premium is a $10 per user a month add-on (billed yearly) that adds AI meeting recaps, notes and tasks, live translated captions, branding, and extra meeting protection to Microsoft Teams. You must already pay for Teams to use it.",
+ "one_liner": "An add-on that makes Teams write up your meetings and translate them live.",
+ "why_care": "If your business already runs on Microsoft Teams and you sit in a lot of meetings, Teams Premium writes AI notes and tasks for you, and lets you catch up on a meeting you missed without watching the whole recording. It also translates captions live, which helps if you meet with people who speak another language.\n\nIt only works on top of a paid Teams plan. If you don't use Teams for meetings, skip it.",
+ "good_for": [
+  "Catch up on a meeting you missed with an AI recap instead of watching the full recording.",
+  "Get AI-written notes and a task list after a call, so nobody has to take minutes.",
+  "Jump to the part of a recording where you were mentioned, or where a certain person spoke.",
+  "Read live translated captions when meeting with a customer or crew who speaks another language (40 languages, per Microsoft's licensing page).",
+  "Put your logo and colors on meeting invites, the lobby, and backgrounds.",
+  "Add watermarks and control who can record a meeting about sensitive deals."
+ ],
+ "how_to_use": "1. In Teams on desktop or the web, start the free 60-day Teams Premium self-service trial with your work sign-in. No card is needed, per Microsoft. If you're the admin, start the 30-day trial (25 licenses) in the Microsoft 365 admin center instead.\n2. Record and transcribe your next Teams meeting.\n3. Afterward, open the meeting's Recap tab and read the AI notes and tasks. Check them against what was actually said before you send them to anyone.",
+ "what_youll_get": "You'll get AI notes, suggested tasks, and a recap of recorded or transcribed Teams meetings, plus extras like chapters and speaker markers in recordings. How good the notes are depends on audio quality and how clearly people talk.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "It's an add-on, not a plan. You need a paid Microsoft 365 or Office 365 subscription and a Teams license first, then $10 per user a month on top, billed yearly.",
+  "Microsoft moved some Premium features into Teams Enterprise on April 1, 2026, per its licensing page. We didn't confirm exactly which ones, or whether a small-business plan gets them. [Unverified]",
+  "Microsoft 365 Business Standard with Copilot ($23.50 per user a month, billed yearly) lists \"chat, call, and catch up with Copilot in Microsoft Teams.\" Check whether that already covers your recap needs before paying for Premium. [Unverified overlap]",
+  "Many features, like watermarks, branding, and encryption, need an admin to set them up first.",
+  "When the trial ends, Premium features stop at once with no grace period. Not on Teams? Read our Zoom AI Companion, Otter.ai, or Read.ai reviews."
+ ],
+ "verdict": "Teams Premium is fine if your business already lives in Microsoft Teams and runs on meetings. But it's an extra $10 per person on top of what you already pay, Microsoft has been moving features around, and some AI recap features may already come with a Copilot plan. That makes it \"Could be left alone.\"",
+ "price_free": "No free plan. Free 60-day self-service trial for users, or a 30-day admin trial with 25 licenses. No card needed for the self-service trial, per Microsoft. Checked Dec 13, 2026.",
+ "price_paid": "$10.00 per user a month, paid yearly, as an add-on. Requires a paid Microsoft 365 or Office 365 subscription and a Teams license (for example, Microsoft 365 Business Basic is $7.00 per user a month, paid yearly). Monthly-billing price not listed on the page we read. [Unverified] USD.",
+ "when_to_use": "* Your business already holds its meetings in Microsoft Teams.\n* You spend hours a week in meetings and miss some of them.\n* You meet with people who speak other languages.\n* You want your branding on client meetings, or tighter control over who records.",
+ "when_to_skip": "* You run meetings on Zoom or Google Meet.\n* You're on a Copilot plan that may already recap Teams meetings.\n* You have a handful of meetings a week.\n* Nobody on your team can handle admin setup.",
+ "missing_text": "Here's what it costs, per Microsoft's Teams Premium and Teams pricing pages, checked Dec 13, 2026.\n\nPlan\tPrice\tWhat you get\nTeams Premium add-on\t$10.00/user/month, paid yearly\tAI recaps, notes and tasks, live translated captions, branding, watermarks, extra meeting protection\nMicrosoft 365 Business Basic\t$7.00/user/month, paid yearly\tWeb and mobile Office apps, business email, Teams meetings (you still need this or similar under Premium)\nMicrosoft 365 Business Standard with Copilot\t$23.50/user/month, paid yearly\tDesktop Office apps, Copilot in Teams and other apps\n\nThe catches:\n\n* Some features apply only when the meeting organizer has Premium. Others, like AI notes and tasks, only work for the person who has the license, per Microsoft's licensing page.\n* Live translation of captions is an organizer feature. If the organizer doesn't have Premium, nobody gets it.\n* The Queues app for call handling also needs a Teams Phone license.\n* Trial data and setup you made in Premium features are lost if you don't buy before the trial ends.\n\nBottom line: Worth a look only if Teams is already where your meetings happen. Otherwise a standalone note taker is simpler.",
+ "privacy": "Teams Premium reads your meeting recordings and transcripts to write recaps, notes, and translations. It also adds controls like watermarks, end-to-end encryption for meetings up to 200 people, and limits on who can record.\n\nWe did not read Microsoft's privacy statement for this review. Read it, and check your recording-consent rules, before recording customer calls.",
+ "alternatives": "* Zoom AI Companion: Meeting recaps built into Zoom. Read our Zoom AI Companion review.\n* Otter.ai: A note taker that works across meeting apps. Read our Otter.ai review.\n* Read.ai: Call notes and follow-ups across apps. Read our Read.ai review."
+}
