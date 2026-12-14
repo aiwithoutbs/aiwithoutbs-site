@@ -369,5 +369,14 @@
    "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-business-options",
    "https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/licensing-enhance-teams"
   ]
+ },
+ {
+  "slug": "runway",
+  "name": "Runway",
+  "official_url": "https://runwayml.com",
+  "price_sources": [
+   "https://runwayml.com/pricing",
+   "https://runwayml.com/product"
+  ]
  }
 ]

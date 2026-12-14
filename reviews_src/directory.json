@@ -738,5 +738,20 @@
   "date_added": "2026-11-04",
   "last_checked": "2026-11-04",
   "why": "Hand off routine tasks like drafting listings; you approve before anything goes out."
+ },
+ {
+  "name": "Runway",
+  "slug": "runway",
+  "url": "https://runwayml.com",
+  "what_its_for": "AI video, image, and audio tool: type a description or upload a photo and get short video clips, or edit footage you already have. Free plan: 125 one-time credits.",
+  "tags": [
+   "video",
+   "images/design"
+  ],
+  "free_tier": true,
+  "paid_from": "$12/mo billed yearly (Standard, 625 credits)",
+  "date_added": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "why": "Make short product or ad clips without a video shoot."
  }
 ]

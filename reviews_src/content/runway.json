@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 14, 2026",
+ "date_iso": "2026-12-14",
+ "title": "Runway Review for Small Business (2026)",
+ "meta_description": "Plain-English Runway review: AI video, images, and audio from a typed description. What it costs, how fast credits go, and when to skip it.",
+ "summary": "Runway makes short AI video clips, images, voice, and music from a typed description or a photo, and edits footage you already have. Free gives 125 one-time credits. Standard is $12 a month billed yearly ($15 monthly) for 625 credits, about 52 seconds of its top video model.",
+ "one_liner": "Type what you want to see, and AI makes a short video clip.",
+ "why_care": "If you sell a product or run ads, Runway can turn a product photo or a typed description into short video clips, swap backgrounds, and remove things from footage without a reshoot. That can stand in for b-roll or a simple ad clip you'd otherwise pay a videographer for.\n\nIf you don't make video for your business, skip it.",
+ "good_for": [
+  "Turn a product photo into a short moving clip for a social post or ad.",
+  "Change the background or lighting of a video you already shot.",
+  "Remove something from a video with a typed instruction, like a sign or a stray person.",
+  "Make quick test versions of an ad idea before paying for a real shoot.",
+  "Add a voiceover, music, or sound effects to a clip (paid plans)."
+ ],
+ "how_to_use": "1. Sign up at runwayml.com. The Free plan gives you 125 one-time credits.\n2. Upload one clear product photo and type what should happen, for example: \"Slow camera push-in on this coffee mug on a wooden counter, morning light, steam rising.\"\n3. Generate a short clip, watch it all the way through, and check the product looks right before you post it.",
+ "what_youll_get": "You'll get a few seconds of AI video per try. Some tries will look great and some won't, and every try spends credits, so expect to burn through a free or Standard allowance quickly.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "Credits go fast. Runway says its Gen-4.5 video model uses 12 credits per second, so Standard's 625 monthly credits is about 52 seconds of that model.",
+  "The Free plan's 125 credits are one time, not monthly.",
+  "On Standard and Pro, unused credits don't roll over. Only Max rolls over up to one month.",
+  "Standard lists \"No watermarks,\" which suggests Free clips carry one. We didn't confirm that. [Unverified]",
+  "Need a talking presenter or training video instead? Read our HeyGen or Synthesia reviews. Just need short clips cut from a long video? Read our Opus Clip review."
+ ],
+ "verdict": "Runway packs a lot of serious video tools into one place, and it can save a shoot for simple product and ad clips. But a few dollars buys only seconds of top-quality video, and most small businesses don't need AI-generated footage every week. That makes it \"It's alright.\"",
+ "price_free": "Free plan with 125 one-time credits and 5GB storage, with a selection of models. Checked Dec 14, 2026.",
+ "price_paid": "Standard $12/month billed yearly ($15 monthly), 625 credits a month. Pro $28/month billed yearly ($35 monthly), 2,250 credits a month. Max $76/month billed yearly ($95 monthly), 9,500 credits a month. USD. Extra credits sold in 1,000-credit minimums; price not listed on the page we read. [Unverified]",
+ "when_to_use": "* You sell products and post video ads or social clips.\n* You want to test an ad idea before paying for a shoot.\n* You already shoot video and want to fix backgrounds, lighting, or stray objects.\n* You're fine trying a few times to get one usable clip.",
+ "when_to_skip": "* You don't make video for your business.\n* You need someone talking to camera. A presenter tool fits better.\n* You need long videos. Credits cover seconds, not minutes, of top-quality video.\n* You want one predictable monthly cost with no credit math.",
+ "missing_text": "Here's what it costs, per Runway's pricing page, checked Dec 14, 2026.\n\nPlan\tPrice\tWhat you get\nFree\t$0\t125 one-time credits, selected models, 5GB storage\nStandard\t$12/month billed yearly ($15 monthly)\t625 credits a month (about 52 seconds of Gen-4.5), all video and image models, no watermarks, 20GB storage\nPro\t$28/month billed yearly ($35 monthly)\t2,250 credits a month, 1 custom voice clone, 1 Brand Kit, top-up credits, 100GB storage\nMax\t$76/month billed yearly ($95 monthly)\t9,500 credits a month, 1-month credit rollover, up to 3 voice clones and Brand Kits, 500GB storage\n\nThe catches:\n\n* Monthly credits on Standard and Pro reset each billing cycle and don't roll over.\n* Different models cost different credits. Gen-4.5 is 60 credits per 5 seconds, and Aleph 2.0 is 140 credits per 5 seconds, per the pricing page.\n* Extra credits you buy never expire, but the minimum purchase is 1,000 credits.\n* We did not read Runway's terms on commercial use of what you make. Check them before running clips in paid ads. [Unverified]\n\nBottom line: Try the free credits on one product clip. Pay only if that clip would have cost you a shoot.",
+ "privacy": "Runway processes the photos, video, and text you upload to make new clips.\n\nWe did not read Runway's privacy policy or terms for this review. Read them before uploading customer footage, people's faces, or anything confidential.",
+ "alternatives": "* HeyGen: Talking-presenter videos from a script. Read our HeyGen review.\n* Synthesia: Training videos without getting on camera. Read our Synthesia review.\n* Adobe Firefly: AI images and video from Adobe. Read our Adobe Firefly review."
+}
