@@ -378,5 +378,14 @@
    "https://runwayml.com/pricing",
    "https://runwayml.com/product"
   ]
+ },
+ {
+  "slug": "ideogram",
+  "name": "Ideogram",
+  "official_url": "https://ideogram.ai",
+  "price_sources": [
+   "https://ideogram.ai/pricing",
+   "https://ideogram.ai/features"
+  ]
  }
 ]

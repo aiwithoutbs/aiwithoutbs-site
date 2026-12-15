@@ -753,5 +753,19 @@
   "date_added": "2026-12-14",
   "last_checked": "2026-12-14",
   "why": "Make short product or ad clips without a video shoot."
+ },
+ {
+  "name": "Ideogram",
+  "slug": "ideogram",
+  "url": "https://ideogram.ai",
+  "tags": [
+   "images/design"
+  ],
+  "date_added": "2026-12-15",
+  "what_its_for": "AI image maker known for readable text in images: flyers, signs, packaging, product photo edits, plus short video. Free plan images are public.",
+  "free_tier": true,
+  "paid_from": "$10 credit pack, or $20/mo (Plus)",
+  "last_checked": "2026-12-15",
+  "why": "Make a flyer or sign mock-up with the words spelled right, without a designer."
  }
 ]

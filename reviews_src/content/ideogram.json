@@ -1,0 +1,34 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 15, 2026",
+ "date_iso": "2026-12-15",
+ "title": "Ideogram Review for Small Business (2026)",
+ "meta_description": "Plain-English Ideogram review: AI images with readable text for flyers, signs, and product shots. What it costs and when to skip it.",
+ "summary": "Ideogram is an AI image maker known for putting readable words in pictures, like posters, signs, and packaging. It also edits product photos and makes short videos. Paid plans start at $20 a month on the plan card, or buy credits from $10 with no subscription.",
+ "one_liner": "AI pictures with words in them that you can actually read.",
+ "why_care": "Most AI image tools mangle the words on a sign or flyer. Ideogram is built to get the text right, so you can draft a sale poster, a menu board, or a product label idea without a designer.\n\nIf you don't make flyers, ads, or product images, skip it.",
+ "good_for": [
+  "Draft a sale flyer or event poster with your headline spelled out in the image.",
+  "Mock up a sign, menu board, or packaging idea before paying a printer.",
+  "Remove the background from a product photo and get a transparent PNG.",
+  "Resize one ad to the sizes each placement needs with the Ad Resizer app.",
+  "Turn a product photo into a short video clip (billed per second)."
+ ],
+ "how_to_use": "1. Sign up at ideogram.ai.\n2. Type something like: \"Bold poster for a hardware store holiday sale. Headline: 20% OFF ALL POWER TOOLS. Subhead: Dec 18-24. Red and white, clean, easy to read from across the street.\"\n3. Check every word, date, and price in the image before you print or post it.",
+ "what_youll_get": "You'll get a few image options to pick from. Some will be close and some won't, so plan on a few tries and small edits.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "On the free plan, images you make are public, per Ideogram's pricing page. Paid plans and credit packs keep new images private.",
+  "PNG, WebP, and upscaled downloads need a paid plan or a credit pack.",
+  "No free trial on subscription plans, and unused monthly priority credits expire at the end of each billing cycle.",
+  "The plan card shows Plus at $20 a month, and the page says yearly billing is cheaper than monthly. We couldn't confirm which billing that $20 is. [Unverified]",
+  "Already pay for Canva? Read our Canva AI review first. Want art-style pictures more than text? Read our Midjourney review."
+ ],
+ "verdict": "Ideogram fixes the thing that makes most AI images useless for a business: garbled words. For a quick flyer, sign mock-up, or product shot, that's worth a try. But Canva already covers a lot of the same ground, and the credit math takes reading. That makes it \"It's alright.\"",
+ "price_free": "Free plan exists; images made on it are public, and PNG, WebP, and upscaled downloads need paid credits. Free allowance not shown on the page we read. [Unverified] Checked Dec 15, 2026.",
+ "price_paid": "Pay as you go: credit packs from $10 (1 credit = 1 cent, good 365 days). Plus $20/mo ($24 in credits), Pro $60/mo ($75), Max $125/mo ($160), Team $30/user/mo. All include unlimited Ideogram in the slow queue. USD, plus tax.",
+ "when_to_use": "* You make flyers, posters, signs, or social graphics with words on them.\n* You sell products and need cleaned-up photos or quick ad sizes.\n* You'd rather pay as you go than add another monthly bill.\n* You'll check every word and number before anything prints.",
+ "when_to_skip": "* You already pay for Canva and it's doing the job.\n* You don't make images for your business.\n* You need a finished logo you'll trademark. Hire a designer.\n* You don't want to think about credits and queues.",
+ "missing_text": "Here's what it costs, per Ideogram's pricing page, checked Dec 15, 2026.\n\nPlan\tPrice\tWhat you get\nPay as you go\t$10 to $1,000\tCredits at 1 cent each, no subscription, good for 365 days\nPlus\t$20/month\t$24 in credits a month, unlimited Ideogram in the slow queue\nPro\t$60/month\t$75 in credits a month, unlimited Ideogram in the slow queue\nMax\t$125/month\t$160 in credits a month, unlimited Ideogram in the slow queue\nTeam\t$30/user/month\tShared billing, private images for every member\n\nThe catches:\n\n* Monthly priority credits don't roll over. Top-up credits do.\n* Images on the free plan are public.\n* Video costs per second of output, from about 5 cents a second at 480p on the cheapest listed model.\n* The page says yearly billing costs less per month, but we couldn't confirm whether the prices above are the yearly or monthly rate. [Unverified]\n\nBottom line: Try a $10 credit pack on one real flyer. Subscribe only if you're making images every week.",
+ "privacy": "On the free plan, what you make is public in Ideogram's community gallery, per its pricing page. Paid plans keep new images private, and Plus and Pro can delete images. Ideogram says it doesn't claim ownership of what you make and allows commercial use, per its terms.\n\nWe did not read Ideogram's full privacy policy for this review. Don't upload customer photos or anything confidential on the free plan.",
+ "alternatives": "* Canva AI: Flyers and social posts in a design tool you may already use. Read our Canva AI review.\n* Midjourney: Pictures that look like you hired a designer. Read our Midjourney review.\n* Adobe Firefly: AI images from Adobe. Read our Adobe Firefly review."
+}
