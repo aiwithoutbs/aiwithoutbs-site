@@ -387,5 +387,14 @@
    "https://ideogram.ai/pricing",
    "https://ideogram.ai/features"
   ]
+ },
+ {
+  "slug": "suno",
+  "name": "Suno",
+  "official_url": "https://suno.com",
+  "price_sources": [
+   "https://suno.com/pricing",
+   "https://help.suno.com/en/articles/2416769"
+  ]
  }
 ]
