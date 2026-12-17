@@ -1,0 +1,35 @@
+{
+ "verdict_tier": "It's alright",
+ "last_checked": "Dec 17, 2026",
+ "date_iso": "2026-12-17",
+ "title": "Shopify Magic (Sidekick) Review for Small Business (2026)",
+ "meta_description": "Plain-English review of Sidekick, Shopify's built-in AI: what it does inside your store, what it costs, and when it's not worth switching for.",
+ "summary": "Sidekick is the AI assistant built into every Shopify plan. It writes product copy, edits photos, and answers questions about your sales. It's included with Shopify, which starts at $29 a month billed yearly.",
+ "one_liner": "An AI helper inside your Shopify store that sees your sales and products.",
+ "why_care": "If you sell on Shopify, Sidekick is already in your admin at no extra cost. It can write product descriptions, set up discounts, and summarize your week using your real store data.\n\nIf you don't sell products online, or you're happy on another platform, skip it.",
+ "good_for": [
+  "Write product descriptions for a batch of new items.",
+  "Turn a phone photo of a product into a cleaner store shot.",
+  "Get a weekly summary of how your store did.",
+  "Set up a discount code or holiday offer.",
+  "Draft social posts and an email campaign for your products.",
+  "Sort your products into collections."
+ ],
+ "how_to_use": "1. Open your Shopify admin and click the purple glasses icon. Shopify says there's no setup.\n2. Type something like: \"Give me a weekly performance summary. Which 3 products sold best, and which are running low on stock?\"\n3. Check every number against your own reports before you act on it, and read any change it suggests before you approve it.",
+ "what_youll_get": "You'll get answers and drafts based on your own store data, and Sidekick can make some changes in your admin for you. Expect to edit the copy so it sounds like you.\n\nWe have not run our own tests for this review.",
+ "missing": [
+  "It only works inside Shopify. No Shopify store, no Sidekick.",
+  "Shopify says AI usage limits vary by plan, but its pricing page just says \"generous AI usage\" with no numbers. [Unverified]",
+  "Sidekick is free, but Shopify isn't: $29 to $299 a month billed yearly, plus card fees from 2.9% + 30¢ on Basic.",
+  "Using another payment processor adds third-party fees of 0.2% to 2% per sale, depending on your plan.",
+  "We didn't read Shopify's privacy policy or AI terms for this review. [Unverified]"
+ ],
+ "verdict": "If you already sell on Shopify, use Sidekick. It costs nothing extra and it knows your store. But it's not a reason to move your business to Shopify by itself. That makes it \"It's alright.\"",
+ "price_free": "No free plan. Sidekick is included in every Shopify plan. New stores get 3 days free, then $1/month for 3 months, per Shopify's pricing page. Checked Dec 17, 2026.",
+ "price_paid": "Basic $29/mo billed yearly ($39 monthly). Grow $79/mo yearly ($105 monthly). Advanced $299/mo yearly ($399 monthly). Plus starts at $2,300/mo. Card fees extra. USD.",
+ "when_to_use": "* You already sell on Shopify.\n* You add new products often and hate writing descriptions.\n* You want quick answers about sales and stock without digging through reports.\n* You'll check its numbers and changes before trusting them.",
+ "when_to_skip": "* You don't sell products online.\n* Your store runs on Wix, Squarespace, or another platform and works fine.\n* You'd only switch to Shopify to get the AI. The monthly plan and card fees are the real cost.\n* You want it to run your store without you checking its work.",
+ "missing_text": "Here's what Shopify costs, per its pricing page, checked Dec 17, 2026. Sidekick comes with every plan.\n\nPlan\tPrice\tWhat you get\nBasic\t$29/month billed yearly, or $39 monthly\tSolo sellers, card rates from 2.9% + 30¢\nGrow\t$79/month billed yearly, or $105 monthly\tUp to 5 staff accounts, card rates from 2.7% + 30¢\nAdvanced\t$299/month billed yearly, or $399 monthly\tUp to 15 staff accounts, card rates from 2.5% + 30¢\nPlus\tStarts at $2,300/month\tUnlimited staff, priority support\n\nThe catches:\n\n* Card fees come out of every sale on top of the monthly plan.\n* Not using Shopify Payments? Shopify charges a third-party fee: 2% on Basic, down to 0.2% on Plus.\n* AI usage limits vary by plan, and the pricing page doesn't give numbers. [Unverified]\n\nBottom line: If you're already on Shopify, Sidekick is a free extra. Use the 3-day trial to test it before you pay.",
+ "privacy": "Sidekick reads your Shopify store data to answer questions. Shopify says each staff member can only use Sidekick for the data and features their admin permissions allow.\n\nWe did not read Shopify's privacy policy or AI terms for this review. [Unverified]",
+ "alternatives": "* Wix AI Website Builder: Build a simple business website with AI. Read our Wix review.\n* Squarespace AI: A polished site with AI help, no free plan. Read our Squarespace AI review.\n* Klaviyo AI: Email and text marketing for online stores. Read our Klaviyo AI review."
+}

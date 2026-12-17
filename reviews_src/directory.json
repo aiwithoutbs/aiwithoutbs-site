@@ -782,5 +782,20 @@
   "paid_from": "$10/mo (Pro), or $8/mo billed yearly",
   "last_checked": "2026-12-16",
   "why": "Make a jingle, on-hold tune, or video background track without hiring a musician."
+ },
+ {
+  "name": "Shopify Magic (Sidekick)",
+  "slug": "shopify-magic",
+  "url": "https://www.shopify.com/magic",
+  "tags": [
+   "coding/website",
+   "marketing/social"
+  ],
+  "date_added": "2026-12-17",
+  "what_its_for": "The AI assistant built into Shopify: writes product copy, edits photos, sets up discounts, and answers questions about your store's sales.",
+  "free_tier": false,
+  "paid_from": "Included with Shopify, from $29/mo billed yearly ($39 monthly)",
+  "last_checked": "2026-12-17",
+  "why": "Already on Shopify? Get product descriptions and sales answers without hiring help."
  }
 ]

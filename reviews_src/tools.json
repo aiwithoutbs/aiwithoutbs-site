@@ -396,5 +396,14 @@
    "https://suno.com/pricing",
    "https://help.suno.com/en/articles/2416769"
   ]
+ },
+ {
+  "slug": "shopify-magic",
+  "name": "Shopify Magic (Sidekick)",
+  "official_url": "https://www.shopify.com/magic",
+  "price_sources": [
+   "https://www.shopify.com/pricing",
+   "https://www.shopify.com/magic"
+  ]
  }
 ]
