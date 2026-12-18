@@ -405,5 +405,14 @@
    "https://www.shopify.com/pricing",
    "https://www.shopify.com/magic"
   ]
+ },
+ {
+  "slug": "pictory",
+  "name": "Pictory",
+  "official_url": "https://pictory.ai/",
+  "price_sources": [
+   "https://pictory.ai/pricing",
+   "https://pictory.ai/"
+  ]
  }
 ]

@@ -797,5 +797,20 @@
   "paid_from": "Included with Shopify, from $29/mo billed yearly ($39 monthly)",
   "last_checked": "2026-12-17",
   "why": "Already on Shopify? Get product descriptions and sales answers without hiring help."
+ },
+ {
+  "name": "Pictory",
+  "slug": "pictory",
+  "url": "https://pictory.ai/",
+  "tags": [
+   "video",
+   "marketing/social"
+  ],
+  "date_added": "2026-12-18",
+  "what_its_for": "Turns a script, blog post, URL, or PowerPoint deck into a captioned video with stock footage, music, and AI voiceovers.",
+  "free_tier": false,
+  "paid_from": "$25/mo billed yearly ($29 monthly); 14-day watermarked trial",
+  "last_checked": "2026-12-18",
+  "why": "Turn existing articles or slide decks into social and explainer videos without getting on camera."
  }
 ]
